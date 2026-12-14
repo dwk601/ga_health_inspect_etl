@@ -3,3 +3,17 @@
 __pycache__
 *.pyc
 .venv
+
+# Local configuration and non-runtime documentation
+.env
+.env.*
+*.pem
+*.key
+.ssh/
+.npmrc
+AGENTS.md
+CLAUDE.md
+.impeccable/
+DESIGN.md
+PRODUCT.md
+README.md
